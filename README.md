@@ -2,8 +2,6 @@
 
 A parameterised RV32I memory subsystem (load/store unit, configurable instruction and data caches, store buffer, arbiter and AXI4-Lite master) taken through RTL design, functional verification in Cadence Xcelium and logic synthesis in Cadence Genus. Six cache configurations are compared on area, timing and power, so the silicon cost of each cache design choice is measured instead of being judged on simulation alone.
 
-> Course project: ASIC Design Lab (BEVD301P), School of Electronics Engineering, Vellore Institute of Technology. This repository covers the front-end part of the flow, up to and including logic synthesis.
-
 **Author:** Bapanapalle Pranav
 **My contribution:** parameter package and generate structure, cache datapath (tag/data arrays, way comparators, replacement unit), load/store unit, cache controller FSM, store buffer, arbiter, AXI4-Lite master, configuration registers, and the verification environment (unit testbenches, random traffic generator, golden memory, regression across configurations).
 
