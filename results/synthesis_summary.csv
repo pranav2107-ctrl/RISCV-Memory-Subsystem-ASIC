@@ -1,0 +1,7 @@
+config,cache_size,ways,line_bytes,write_policy,cell_area_um2,leaf_cells,sequential,combinational,worst_slack_ps,tns,violating_paths,leakage_mw,internal_mw,switching_mw,total_power_mw,register_share_percent
+C0,1 KB,1,16,write-through,565326.3,49172,21050,28122,5.5,0.0,0,3.315,32.646,1.077,37.038,93.84
+C1,1 KB,2,16,write-through,583752.3,54095,21244,32851,10.0,0.0,0,3.403,33.463,1.080,37.946,92.72
+C2,1 KB,4,16,write-through,590606.8,54775,21374,33401,2.5,0.0,0,3.451,31.427,0.515,35.393,95.53
+C3,1 KB,2,32,write-through,530494.6,46526,19677,26849,1.9,0.0,0,3.095,30.494,1.031,34.619,93.11
+C4,1 KB,2,16,write-back,599780.4,62383,21309,41074,15.5,0.0,0,3.351,33.825,1.231,38.406,91.73
+C5,2 KB,2,16,write-back,1125449.7,110647,40638,70009,0.3,0.0,0,6.655,64.541,2.045,73.236,91.79
